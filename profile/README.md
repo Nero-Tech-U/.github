@@ -15,7 +15,6 @@
     <a href="https://github.com/orgs/Nero-Tech-U/people">
       <img src="https://img.shields.io/github/followers/Nero-Tech?label=Communaut%C3%A9&style=for-the-badge&color=1E1E2E&logo=github&logoColor=A855F7" alt="Membres" />
     </a>
-    <img src="https://img.shields.io/badge/Recrutement-Ouvert-10B981?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Recrutement" />
   </p>
 
 </div>
