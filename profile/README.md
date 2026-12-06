@@ -30,30 +30,4 @@ Nous privilégions une approche pragmatique : **itération rapide, code propre e
 
 ---
 
-## Vision & Feuille de route
 
-| Pilier | Notre approche |
-| :--- | :--- |
-| **Ingénierie & R&D** | Concevoir des solutions modernes en s'appuyant sur des architectures solides et scalables. |
-| **Incubation privée** | Développer nos projets phares en interne jusqu'à leur maturité avant de les ouvrir au public. |
-| **Synergie d'équipe** | Fédérer un noyau dur de développeurs autonomes autour d'une culture de partage technique. |
-| **Qualité avant tout** | Refuser le « vite fait » au profit de produits finis, maintenables et optimisés. |
-
----
-
-## Écosystème & Stack Technique
-
-Nos projets couvrent le développement d'applications, d'outils et de systèmes interactifs. Voici les technologies au cœur de notre quotidien :
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cs,cpp,python,js,ts,react,nodejs,git,docker,linux&theme=dark" alt="Tech Stack" />
-</p>
-
-## 📬 Contact & Collaboration
-
-Une question, une proposition de projet ou l'envie de rejoindre l'équipe ?
-
-* 💬 **Candidatures & Échanges :** Ouvre une *Issue* ou une *Discussion* sur nos dépôts publics, ou contacte directement l'un de nos membres.
-* 🌐 **Organisation :** [github.com/Nero-Tech](https://github.com/Nero-Tech)
-
-<br />
