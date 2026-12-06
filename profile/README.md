@@ -20,14 +20,3 @@
 
 </div>
 
----
-
-## À propos de Nero Tech
-
-> **Nero Tech** est un studio de développement indépendant guidé par l'exigence technique et la créativité. Notre mission : concevoir des logiciels performants, des outils robustes et des expériences interactives uniques.
-
-Nous privilégions une approche pragmatique : **itération rapide, code propre et architecture pensée pour durer**. Une grande partie de nos travaux reste en R&D privée jusqu'à atteindre notre standard de qualité avant toute publication.
-
----
-
-
