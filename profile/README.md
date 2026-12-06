@@ -4,7 +4,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=28&duration=2800&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=Bienvenue+chez+Nero+Tech+%E2%9A%A1;L'ing%C3%A9nierie+logicielle%2C+repens%C3%A9e.;Construisons+le+studio+de+demain." alt="Nero Tech Typing" />
 
   <p align="center">
-    <strong>Studio de développement indépendant • Innovation logicielle • Architecture moderne</strong>
+    <strong>Studio indépendant • Software • Network • Cybersécurité</strong>
   </p>
 
   <!-- Badges de statut -->
